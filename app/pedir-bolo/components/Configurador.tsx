@@ -31,7 +31,7 @@ export default function Configurador({ pedido, setField }: Props) {
             Monte seu pedido
           </h2>
           <p className="text-stone-500">
-            Siga as etapas. O preço atualiza automaticamente.
+            Siga os passos abaixo para montar seu pedido. O valor atualiza em tempo real.
           </p>
         </header>
 

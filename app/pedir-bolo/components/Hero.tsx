@@ -16,10 +16,10 @@ export default function Hero() {
             Doceria da Jessik
           </p>
           <h1 className="mb-4 text-4xl font-bold leading-[1.05] tracking-tight text-stone-900 text-balance md:text-5xl lg:text-6xl">
-            Monte seu bolo personalizado
+            Monte seu bolo aqui e veja o valor na hora
           </h1>
           <p className="mb-7 max-w-md text-lg text-stone-500 text-pretty">
-            Escolha sabor, tamanho e envie seu pedido direto para confirmação.
+            Escolha massa, recheio e tamanho. O pedido já vai pronto para o WhatsApp.
           </p>
 
           <button
