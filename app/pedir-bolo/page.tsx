@@ -24,10 +24,10 @@ export default function PedirBoloPage() {
                 <line x1="12" y1="6" x2="12" y2="3" />
               </svg>
             </div>
-            <span className="text-[15px] font-bold text-stone-900">Doçuras Jessik</span>
+            <span className="text-[15px] font-bold text-stone-900">Doçuras da Jessik</span>
           </div>
           <a
-            href="https://wa.me/5562985700709"
+            href={`https://wa.me/5577999797288?text=${encodeURIComponent("Olá! Vim pelo site e gostaria de saber mais sobre os bolos 😊")}`}
             target="_blank"
             rel="noopener noreferrer"
             className="rounded-full border border-pink-200 px-3.5 py-1.5 text-sm font-semibold text-stone-700 transition hover:bg-pink-50"
@@ -41,7 +41,7 @@ export default function PedirBoloPage() {
       <Configurador />
 
       <footer className="border-t border-pink-100 px-6 py-8 text-center text-xs text-stone-400">
-        Doçuras Jessik · Confeitaria artesanal
+        Doçuras da Jessik · Confeitaria artesanal
       </footer>
     </main>
   );

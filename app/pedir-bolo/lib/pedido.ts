@@ -63,7 +63,7 @@ export const RECHEIOS_ESP = [
 export const ADICIONAL_ESPECIAL = 10;
 export const ADICIONAL_DOIS_RECHEIOS = 25;
 
-export const WHATSAPP_NUMERO = "5562985700709";
+export const WHATSAPP_NUMERO = "5577999797288";
 
 // ------- CÁLCULO DE PREÇO -------
 export function calcularTotal(p: Pedido): number {

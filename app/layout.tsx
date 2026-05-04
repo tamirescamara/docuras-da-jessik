@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import './globals.css'
 
 export const metadata: Metadata = {
-  title: 'Doçuras Jessik — Faça seu pedido',
+  title: 'Doçuras da Jessik — Faça seu pedido',
   description: 'Bolos e pudins artesanais. Monte seu pedido online e receba pelo WhatsApp.',
 }
 

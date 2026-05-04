@@ -68,4 +68,4 @@ export const TODOS_RECHEIOS: Recheio[] = [
 
 export const ADICIONAL_DOIS_RECHEIOS = 25;
 
-export const WHATSAPP_NUMERO = '5562985700709'; // Substitua pelo número real da Jessik
+export const WHATSAPP_NUMERO = '5577999797288';

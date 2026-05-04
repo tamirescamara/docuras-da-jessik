@@ -34,19 +34,33 @@ export default function Resumo({ pedido, total }: Props) {
               Comece escolhendo um produto acima.
             </p>
           ) : (
-            <ul className="mb-5 flex flex-col">
-              {linhas.map((l, i) => (
-                <li
-                  key={i}
-                  className="grid grid-cols-1 gap-1 border-b border-pink-100 py-3 text-[15px] last:border-b-0 sm:grid-cols-[130px_1fr] sm:gap-4"
-                >
-                  <span className="font-medium text-stone-500">{l.label}</span>
-                  <span className="font-semibold text-stone-900 text-pretty">
-                    {l.value}
-                  </span>
-                </li>
-              ))}
-            </ul>
+            <>
+              <ul className="mb-3 flex flex-col">
+                {linhas.map((l, i) => (
+                  <li
+                    key={i}
+                    className="grid grid-cols-1 gap-1 border-b border-pink-100 py-3 text-[15px] last:border-b-0 sm:grid-cols-[130px_1fr] sm:gap-4"
+                  >
+                    <span className="font-medium text-stone-500">{l.label}</span>
+                    <span className="font-semibold text-stone-900 text-pretty">
+                      {l.value}
+                    </span>
+                  </li>
+                ))}
+              </ul>
+              <p className="mb-4 text-[12px] text-stone-400">
+                Você pode ajustar qualquer item antes de enviar.
+              </p>
+            </>
+          )}
+
+          {valido && (
+            <p className="mb-2 flex items-center gap-1.5 text-[12px] font-semibold text-emerald-600">
+              <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+              Seu pedido está pronto para envio
+            </p>
           )}
 
           <div className="mb-3 flex items-center justify-between rounded-2xl border-[1.5px] border-pink-400 bg-pink-50 px-5 py-4 font-semibold text-stone-700 shadow-[0_4px_16px_-6px_rgba(199,59,98,0.18)]">
@@ -57,10 +71,14 @@ export default function Resumo({ pedido, total }: Props) {
           </div>
 
           {pedido.decoracaoEspecial && (
-            <p className="mb-4 text-[13px] italic text-stone-500">
+            <p className="mb-3 text-[13px] italic text-stone-500">
               * Decoração especial: valor a combinar no WhatsApp.
             </p>
           )}
+
+          <p className="mb-3 text-center text-[12px] text-stone-400">
+            Pedidos com antecedência mínima de 3 dias. Garanta sua data.
+          </p>
 
           <a
             href={valido ? link : undefined}
@@ -87,6 +105,10 @@ export default function Resumo({ pedido, total }: Props) {
               Complete as etapas obrigatórias para enviar.
             </p>
           )}
+
+          <p className="mt-3 text-center text-[12px] text-stone-400">
+            Você poderá confirmar todos os detalhes no WhatsApp antes de finalizar.
+          </p>
         </div>
       </div>
     </section>

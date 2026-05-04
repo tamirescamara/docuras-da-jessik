@@ -37,12 +37,12 @@ export default function Hero() {
         </p>
 
         <h1 className="mb-4 text-4xl font-bold leading-tight tracking-tight text-stone-900 md:text-5xl">
-          Doçuras Jessik
+          Monte seu bolo aqui e veja o valor na hora
         </h1>
 
         <p className="mb-8 text-lg text-stone-500">
-          Monte seu pedido abaixo. Escolha o produto, tamanho e recheio —{' '}
-          <strong className="font-semibold text-stone-700">o preço aparece na hora.</strong>
+          Escolha massa, recheio e tamanho.{' '}
+          <strong className="font-semibold text-stone-700">O pedido já vai pronto para o WhatsApp.</strong>
         </p>
 
         <button
@@ -80,6 +80,9 @@ export default function Hero() {
             <polyline points="12 6 12 12 16 14" />
           </svg>
           Pedidos com mínimo 3 dias de antecedência
+        </p>
+        <p className="mt-2 text-sm text-stone-400">
+          Pedido simples e rápido, sem complicação
         </p>
       </div>
     </section>
